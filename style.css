@@ -1,0 +1,134 @@
+body{
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+nav{
+    height: 80px;
+    width: 100%;
+    background-color: #000;
+    padding: 15px 30px;
+    position: fixed;
+    top: 0;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-content: center;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    transition: 0.3s;
+}
+nav ul li a:hover{
+    color: #ff9800;
+}
+.header{
+    background: url(heroimg.jpeg) no-repeat center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+}
+.header h1{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.header p{
+    max-width: 600px;
+    margin: auto;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.header a{
+    display: inline-block;
+    padding: 12px 25px;
+    background: #ff9800;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.header a:hover{
+    background:#412803;
+}
+.section p, .featured p, .cta p{
+    margin-bottom:20px;
+    font-size: 18px;
+    color:black;
+}
+.section ul{
+    max-width: 700px;
+    margin-top: 20px;
+    list-style-type:lower-roman;
+}
+.section ul li{
+    margin-bottom: 20px;
+}
+/*.featured p{
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.featured p:hover{
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}*/
+.preview a, .cta a {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.preview a:hover, .cta a:hover {
+    background: #ff9800;
+}
+.content {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+    line-height: 1.8;
+    text-align: center;
+}
+.content h1 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #222;
+}
+.content p {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #444;
+}
+
+.content h2 {
+  margin-top: 30px;
+  font-size: 28px;
+  color: #000;
+}
+.content ul {
+  text-align: left;
+  display: inline-block; 
+  margin-top: 15px;
+}
+.content ul li {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #333;
+}
+
+
+
+
+
+
